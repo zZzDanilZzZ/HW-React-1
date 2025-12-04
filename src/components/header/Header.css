@@ -1,0 +1,15 @@
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.header__navs {
+    display: flex;
+    flex-direction: row;
+}
+
+.header__nav {
+    padding: 0 50px 0 50px;
+}

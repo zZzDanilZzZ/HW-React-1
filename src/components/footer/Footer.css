@@ -1,0 +1,15 @@
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 10vh;
+    background-color: dimgrey;
+    color: wheat;
+    margin-top: auto;  
+}
+
+.footer__nav {
+    padding: 0 40px;
+    color: wheat;
+    text-decoration: none;
+}
